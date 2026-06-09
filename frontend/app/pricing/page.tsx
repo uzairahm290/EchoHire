@@ -118,7 +118,7 @@ export default function PricingPage() {
               }`}
             >
               {plan.featured && (
-                <div className="absolute -top-4 left-1/2 -translate-x-1/2 rounded-full bg-primary px-6 py-1.5 text-xs font-black uppercase tracking-widest text-foreground">
+                <div className="absolute -top-4 left-1/2 -translate-x-1/2 rounded-full bg-primary px-6 py-1.5 text-xs font-black uppercase tracking-widest text-white">
                   Most Popular
                 </div>
               )}
@@ -165,7 +165,7 @@ export default function PricingPage() {
               <div className="flex-1 space-y-3.5 mb-6">
                 {plan.perks.map((perk) => (
                   <div key={perk} className="flex items-start gap-4">
-                    <div className={`mt-1 flex h-5 w-5 shrink-0 items-center justify-center rounded-full ${plan.featured ? "bg-primary text-foreground" : "bg-surface-2 text-text-muted"}`}>
+                    <div className={`mt-1 flex h-5 w-5 shrink-0 items-center justify-center rounded-full ${plan.featured ? "bg-primary text-white" : "bg-surface-2 text-text-muted"}`}>
                       <FiCheck size={12} strokeWidth={4} />
                     </div>
                     <span className="text-sm font-medium text-foreground/80 leading-snug">{perk}</span>
@@ -175,7 +175,7 @@ export default function PricingPage() {
 
               <button className={`w-full rounded-2xl py-4 font-black uppercase tracking-widest transition-all active:scale-[0.98] ${
                 plan.featured
-                  ? "bg-primary text-foreground hover:bg-primary-hover"
+                  ? "bg-primary text-white hover:bg-primary-hover"
                   : "bg-surface-2 border border-border-medium text-foreground hover:bg-surface-2"
               }`}>
                 {plan.buttonText}
