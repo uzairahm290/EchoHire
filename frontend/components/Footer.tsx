@@ -62,7 +62,7 @@ export default function Footer() {
                 <button
                   type="submit"
                   aria-label="Subscribe"
-                  className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-primary text-foreground transition hover:bg-primary-hover focus:ring-2 focus:ring-primary/40"
+                  className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-primary text-white transition hover:bg-primary-hover focus:ring-2 focus:ring-primary/40"
                 >
                   <FiSend size={16} />
                 </button>
@@ -73,7 +73,7 @@ export default function Footer() {
           {/* Navigation Columns */}
           {Object.entries(footerNavigation).map(([title, links]) => (
             <div key={title}>
-              <h3 className="text-sm font-bold uppercase tracking-widest text-blue-100/80">
+              <h3 className="text-sm font-bold uppercase tracking-widest text-text-muted">
                 {title}
               </h3>
               <ul className="mt-4 space-y-3">

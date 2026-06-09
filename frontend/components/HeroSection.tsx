@@ -147,12 +147,12 @@ function TypewriterTerminal() {
   }, []);
 
   return (
-    <div className="rounded-xl border border-white/[0.05] bg-background/95 overflow-hidden">
-      <div className="flex items-center gap-1.5 px-4 py-2.5 border-b border-white/[0.04] bg-surface-1">
+    <div className="rounded-xl border border-white/[0.05] bg-slate-950/95 overflow-hidden">
+      <div className="flex items-center gap-1.5 px-4 py-2.5 border-b border-white/[0.04] bg-slate-900">
         <div className="h-2.5 w-2.5 rounded-full bg-red-500/70" />
         <div className="h-2.5 w-2.5 rounded-full bg-yellow-400/70" />
         <div className="h-2.5 w-2.5 rounded-full bg-emerald-500/70" />
-        <span className="ml-4 font-mono text-[10px] text-[#3d5070] tracking-wide">
+        <span className="ml-4 font-mono text-[10px] text-slate-400 tracking-wide">
           echohire · ai-evaluator · session_0x4f2a
         </span>
       </div>
@@ -194,13 +194,13 @@ export default function HeroSection() {
         className="absolute inset-0 pointer-events-none"
         style={{
           background:
-            "radial-gradient(ellipse 75% 65% at 50% 50%, transparent 0%, #030712 100%)",
+            "radial-gradient(ellipse 75% 65% at 50% 50%, transparent 0%, var(--background) 100%)",
         }}
       />
       {/* L1b: left-side darkening for left-column readability */}
       <div
         className="absolute inset-y-0 left-0 w-[58%] pointer-events-none"
-        style={{ background: "linear-gradient(to right, #030712 45%, transparent 100%)" }}
+        style={{ background: "linear-gradient(to right, var(--background) 45%, transparent 100%)" }}
       />
 
       {/* L2: hairline anchor */}
@@ -255,7 +255,7 @@ export default function HeroSection() {
               <span className="block overflow-hidden mt-2">
                 <motion.span
                   variants={wordReveal}
-                  className="block text-[#2e4268] font-light text-[32px] md:text-[40px] lg:text-[46px] leading-[1] tracking-wide"
+                  className="block text-[#2e4268] dark:text-text-muted font-light text-[32px] md:text-[40px] lg:text-[46px] leading-[1] tracking-wide"
                 >
                   by EchoHire.
                 </motion.span>
@@ -265,24 +265,24 @@ export default function HeroSection() {
             {/* Subtext */}
             <motion.p
               variants={fadeUp}
-              className="text-[15px] md:text-base text-[#7f92be] leading-relaxed max-w-[500px]"
+              className="text-[15px] md:text-base text-text-secondary leading-relaxed max-w-[500px]"
             >
               The objective, efficient, and deeply technical assessment platform powered by generative AI.{" "}
-              <span className="text-[#a8bcdd]">Evaluate candidates fairly, at scale.</span>
+              <span className="text-primary dark:text-[#a8bcdd] font-semibold">Evaluate candidates fairly, at scale.</span>
             </motion.p>
 
             {/* CTAs — flat solid fill, pure hue-shift on hover, zero shadow */}
             <motion.div variants={fadeUp} className="flex flex-col sm:flex-row items-start gap-3">
               <Link
                 href="/auth"
-                className="group inline-flex min-h-[52px] items-center justify-center gap-2.5 rounded-xl bg-[#227dff] px-8 py-3 text-[15px] font-semibold text-foreground transition-colors hover:bg-[#1a68d4] active:bg-[#1558b8] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#227dff]/60"
+                className="group inline-flex min-h-[52px] items-center justify-center gap-2.5 rounded-xl bg-primary px-8 py-3 text-[15px] font-bold text-white hover:bg-primary-hover transition-all active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/60"
               >
                 Start Free Trial
                 <FiArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
               </Link>
               <Link
                 href="#demo"
-                className="inline-flex min-h-[52px] items-center justify-center gap-2.5 rounded-xl bg-white/[0.05] px-8 py-3 text-[15px] font-medium text-[#dbe7ff] transition-colors hover:bg-white/[0.09] active:bg-white/[0.13] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/20"
+                className="inline-flex min-h-[52px] items-center justify-center gap-2.5 rounded-xl bg-surface-2 border border-border-medium px-8 py-3 text-[15px] font-bold text-foreground transition-all hover:bg-surface-1 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/20"
               >
                 <FiPlay className="h-4 w-4" />
                 See how it works
@@ -292,8 +292,8 @@ export default function HeroSection() {
             {/* Trust micro-row */}
             <motion.div variants={fadeUp} className="flex flex-wrap gap-5">
               {["No credit card required", "14-day free trial", "Cancel anytime"].map((t) => (
-                <span key={t} className="flex items-center gap-1.5 text-sm text-[#4a5e80]">
-                  <FiCheckCircle className="w-3.5 h-3.5 text-[#227dff]" />
+                <span key={t} className="flex items-center gap-1.5 text-sm text-text-muted">
+                  <FiCheckCircle className="w-3.5 h-3.5 text-primary" />
                   {t}
                 </span>
               ))}
@@ -307,15 +307,15 @@ export default function HeroSection() {
             transition={{ duration: 0.85, delay: 0.3, ease: [0.22, 1, 0.36, 1] }}
             className="hidden lg:flex flex-col gap-4"
           >
-            {/* Depth plane 1: `bg-surface-1` wraps the terminal */}
-            <div className="rounded-[1.5rem] bg-surface-1 border border-white/[0.05] p-4">
+            {/* Depth plane 1: explicitly styled dark wrapper for code card contrast */}
+            <div className="rounded-[1.5rem] bg-slate-900 border border-white/[0.05] p-4">
               <TypewriterTerminal />
             </div>
 
-            {/* Depth plane 2: metric cards at `bg-surface-2` */}
+            {/* Depth plane 2: metric cards */}
             <div className="grid grid-cols-3 gap-3">
               {[
-                { label: "Interviews", value: "24k+", sub: "this month",       accent: "#227dff" },
+                { label: "Interviews", value: "24k+", sub: "this month",       accent: "var(--primary)" },
                 { label: "Avg. Score", value: "87",   sub: "/ 100 baseline",   accent: "#4ade80" },
                 { label: "Hire Speed", value: "3.2×", sub: "faster decisions", accent: "#a78bfa" },
               ].map((c, i) => (
@@ -324,15 +324,15 @@ export default function HeroSection() {
                   initial={{ opacity: 0, y: 14 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: 0.65 + i * 0.1, duration: 0.45 }}
-                  className="rounded-xl bg-surface-2 border border-white/[0.04] px-3 py-4 flex flex-col gap-1"
+                  className="rounded-xl bg-surface-2 border border-border-medium px-3 py-4 flex flex-col gap-1"
                 >
-                  <p className="text-[9px] font-bold uppercase tracking-widest text-[#4a5e80]">
+                  <p className="text-[9px] font-bold uppercase tracking-widest text-text-muted">
                     {c.label}
                   </p>
                   <p className="text-[22px] font-black leading-none" style={{ color: c.accent }}>
                     {c.value}
                   </p>
-                  <p className="text-[9px] text-[#3d5070]">{c.sub}</p>
+                  <p className="text-[9px] text-text-muted">{c.sub}</p>
                 </motion.div>
               ))}
             </div>
@@ -343,7 +343,7 @@ export default function HeroSection() {
       {/* L4: bottom fade — connects seamlessly to next section via colour only */}
       <div
         className="absolute inset-x-0 bottom-0 h-28 pointer-events-none"
-        style={{ background: "linear-gradient(to bottom, transparent, #030712)" }}
+        style={{ background: "linear-gradient(to bottom, transparent, var(--background))" }}
       />
     </section>
   );

@@ -32,7 +32,7 @@ export default function HowItWorksStepper() {
         <h2 className="text-3xl font-extrabold tracking-tight text-foreground md:text-5xl">
           How EchoHire Works
         </h2>
-        <p className="mx-auto mt-4 max-w-2xl text-lg text-[#98a7cb]">
+        <p className="mx-auto mt-4 max-w-2xl text-lg text-text-secondary">
           A seamless process designed to save your engineering team hundreds of hours.
         </p>
       </div>
@@ -47,21 +47,21 @@ export default function HowItWorksStepper() {
                 key={step.id}
                 onClick={() => setActiveStep(step.id)}
                 className={`group flex items-start gap-6 rounded-[2rem] border p-6 text-left transition-all duration-300 ${isActive
-                  ? "border-[#227dff]/30 bg-surface-1"
+                  ? "border-primary/30 bg-surface-1"
                   : "border-transparent hover:bg-surface-2"
                   }`}
               >
                 <div
                   className={`mt-1 flex h-10 w-10 shrink-0 items-center justify-center rounded-full border transition-colors ${isActive
-                    ? "border-[#227dff] bg-[#227dff]/10 text-[#227dff]"
-                    : "border-border-medium bg-transparent text-[#7f92be] group-hover:text-foreground"
+                    ? "border-primary bg-primary/10 text-primary"
+                    : "border-border-medium bg-transparent text-text-muted group-hover:text-foreground"
                     }`}
                 >
                   <CheckCircle2 className="h-5 w-5" />
                 </div>
                 <div>
                   <h3
-                    className={`text-xl font-bold transition-colors ${isActive ? "text-foreground" : "text-[#7f92be] group-hover:text-foreground"
+                    className={`text-xl font-bold transition-colors ${isActive ? "text-foreground" : "text-text-muted group-hover:text-foreground"
                       }`}
                   >
                     {step.title}
@@ -69,10 +69,10 @@ export default function HowItWorksStepper() {
                   <AnimatePresence initial={false}>
                     {isActive && (
                       <motion.p
-                        initial={{ opacity: 0, height: 0, marginTop: 0 }}
-                        animate={{ opacity: 1, height: "auto", marginTop: 8 }}
-                        exit={{ opacity: 0, height: 0, marginTop: 0 }}
-                        className="text-[#98a7cb] leading-relaxed overflow-hidden"
+                         initial={{ opacity: 0, height: 0, marginTop: 0 }}
+                         animate={{ opacity: 1, height: "auto", marginTop: 8 }}
+                         exit={{ opacity: 0, height: 0, marginTop: 0 }}
+                         className="text-text-secondary leading-relaxed overflow-hidden"
                       >
                         {step.description}
                       </motion.p>
@@ -100,10 +100,10 @@ export default function HowItWorksStepper() {
                 return (
                   <>
                     <div className="mb-8 flex h-32 w-32 items-center justify-center rounded-3xl border border-border-subtle bg-surface-2">
-                      <ActiveIcon className="h-16 w-16 text-[#227dff]" />
+                      <ActiveIcon className="h-16 w-16 text-primary" />
                     </div>
                     <h4 className="text-2xl font-bold text-foreground mb-2">{steps[activeStep].title}</h4>
-                    <p className="text-[#7f92be] max-w-md mx-auto">
+                    <p className="text-text-secondary max-w-md mx-auto">
                       Visual representation of the {steps[activeStep].title.toLowerCase()} process taking place within the EchoHire system.
                     </p>
                   </>

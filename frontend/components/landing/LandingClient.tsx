@@ -35,7 +35,7 @@ export default function LandingClient() {
               <div className="flex flex-col sm:flex-row items-center justify-center gap-6 pt-6">
                 <Link
                   href="/auth"
-                  className="w-full sm:w-auto min-h-[56px] px-10 py-4 bg-primary text-foreground font-bold rounded-2xl transition-all hover:bg-primary-hover active:scale-95 flex items-center justify-center gap-3 text-lg"
+                  className="w-full sm:w-auto min-h-[56px] px-10 py-4 bg-primary text-white font-bold rounded-2xl transition-all hover:bg-primary-hover active:scale-95 flex items-center justify-center gap-3 text-lg"
                 >
                   Get Started for Free
                   <FiArrowRight size={20} />

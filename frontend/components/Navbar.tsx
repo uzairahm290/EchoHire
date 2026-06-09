@@ -63,7 +63,7 @@ export default function Navbar() {
         {/* Logo Section */}
         <Link href="/" className="flex items-center gap-3 group transition-transform active:scale-95">
           <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary transition-colors group-hover:bg-primary-hover">
-            <span className="text-base font-black text-foreground">EH</span>
+            <span className="text-base font-black text-white">EH</span>
           </div>
           <span className="text-2xl font-bold tracking-tight text-foreground transition-colors">
             Echo<span className="text-primary">Hire</span>
@@ -90,7 +90,7 @@ export default function Navbar() {
           {!loading && user ? (
             <Link
               href={user.role === "recruiter" ? "/recruiter/dashboard" : "/candidate/dashboard"}
-              className="rounded-xl bg-primary px-7 py-3 text-sm font-bold text-foreground transition-all hover:bg-primary-hover active:scale-95"
+              className="rounded-xl bg-primary px-7 py-3 text-sm font-bold text-white transition-all hover:bg-primary-hover active:scale-95"
             >
               Dashboard
             </Link>
@@ -104,7 +104,7 @@ export default function Navbar() {
               </Link>
               <Link
                 href="/auth"
-                className="rounded-xl bg-primary px-7 py-3 text-sm font-bold text-foreground transition-all hover:bg-primary-hover active:scale-95"
+                className="rounded-xl bg-primary px-7 py-3 text-sm font-bold text-white transition-all hover:bg-primary-hover active:scale-95"
               >
                 Get Started
               </Link>
@@ -160,7 +160,7 @@ export default function Navbar() {
                   <Link
                     href="/auth"
                     onClick={() => setIsOpen(false)}
-                    className="w-full rounded-2xl bg-primary py-4 text-center font-bold text-foreground transition-colors hover:bg-primary-hover"
+                    className="w-full rounded-2xl bg-primary py-4 text-center font-bold text-white transition-colors hover:bg-primary-hover"
                   >
                     Get Started
                   </Link>

@@ -41,12 +41,12 @@ export default function TestimonialsMarquee() {
                 key={i}
                 className="w-[350px] md:w-[450px] shrink-0 rounded-3xl border border-border-medium bg-surface-1 p-8 flex flex-col justify-between"
               >
-                <p className="text-lg text-[#dbe7ff] leading-relaxed mb-8">
+                <p className="text-lg text-text-secondary leading-relaxed mb-8">
                   &ldquo;{testimonial.quote}&rdquo;
                 </p>
                 <div>
                   <h4 className="font-bold text-foreground">{testimonial.author}</h4>
-                  <p className="text-sm text-[#7f92be]">{testimonial.role}</p>
+                  <p className="text-sm text-text-muted">{testimonial.role}</p>
                 </div>
               </div>
             ))}
@@ -54,8 +54,8 @@ export default function TestimonialsMarquee() {
         </div>
 
         {/* Gradient fades for the edges */}
-        <div className="pointer-events-none absolute inset-y-0 left-0 w-1/6 bg-gradient-to-r from-[#030712] to-transparent"></div>
-        <div className="pointer-events-none absolute inset-y-0 right-0 w-1/6 bg-gradient-to-l from-[#030712] to-transparent"></div>
+        <div className="pointer-events-none absolute inset-y-0 left-0 w-1/6 bg-gradient-to-r from-background to-transparent"></div>
+        <div className="pointer-events-none absolute inset-y-0 right-0 w-1/6 bg-gradient-to-l from-background to-transparent"></div>
       </div>
     </section>
   );

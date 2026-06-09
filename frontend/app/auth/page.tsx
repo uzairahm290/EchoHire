@@ -357,7 +357,7 @@ function AuthContent() {
           <div className="relative z-10">
             <Link href="/" className="flex items-center gap-3 active:scale-95 transition-transform w-fit">
               <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary">
-                <span className="text-base font-black text-foreground">EH</span>
+                <span className="text-base font-black text-white">EH</span>
               </div>
               <span className="text-2xl font-bold tracking-tight text-foreground">
                 Echo<span className="text-primary">Hire</span>
@@ -424,7 +424,7 @@ function AuthContent() {
             <div className="lg:hidden mb-12">
               <Link href="/" className="flex items-center gap-3">
                 <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary">
-                  <span className="text-base font-black text-foreground">EH</span>
+                  <span className="text-base font-black text-white">EH</span>
                 </div>
                 <span className="text-2xl font-bold tracking-tight text-foreground">EchoHire</span>
               </Link>
@@ -540,7 +540,7 @@ function AuthContent() {
                                 onClick={() => setRole(r)}
                                 className={`h-11 rounded-xl border text-xs font-bold uppercase tracking-widest transition-all
                               ${role === r
-                                    ? "bg-primary border-primary text-foreground"
+                                    ? "bg-primary border-primary text-white"
                                     : "bg-surface-2 border-border-medium text-text-muted hover:border-text-muted"
                                   }
                             `}
@@ -573,7 +573,7 @@ function AuthContent() {
                     <button
                       type="submit"
                       disabled={isSubmitting}
-                      className="w-full h-[56px] rounded-xl bg-primary text-sm font-bold text-foreground uppercase tracking-widest transition-all hover:bg-primary-hover active:scale-[0.98] disabled:opacity-50 flex items-center justify-center gap-3"
+                      className="w-full h-[56px] rounded-xl bg-primary text-sm font-bold text-white uppercase tracking-widest transition-all hover:bg-primary-hover active:scale-[0.98] disabled:opacity-50 flex items-center justify-center gap-3"
                     >
                       {isSubmitting 
                         ? "Authenticating..." 
