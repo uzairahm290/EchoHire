@@ -2,7 +2,7 @@ import { Interview } from "../models/interview.model";
 import { Job } from "../models/job.model";
 import { User } from "../models/user.model";
 import { AppError } from "../utils/AppError.utils";
-import { v4 as uuidv4 } from "uuid";
+import { randomUUID } from "crypto";
 import { sendAssessmentLink } from "./email.service";
 
 export const createInterviewService = async (
@@ -50,7 +50,7 @@ export const createInterviewService = async (
         }
     ];
 
-    const assessment_token = uuidv4();
+    const assessment_token = randomUUID();
     const join_code = Math.random().toString(36).substring(2, 10).toUpperCase();
 
     // Creating the Interview Instance
